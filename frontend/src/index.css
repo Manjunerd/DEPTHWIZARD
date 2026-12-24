@@ -1,0 +1,25 @@
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
+@import '@fontsource/barlow/600.css';
+@import '@fontsource/barlow-semi-condensed/500.css';
+@import '@fontsource/barlow-semi-condensed/600.css';
+@import '@fontsource/barlow-semi-condensed/700.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { @apply bg-ink text-fg font-sans antialiased; font-variant-numeric: tabular-nums; margin: 0; overflow: hidden; }
+* { scrollbar-width: thin; scrollbar-color: #4a5058 transparent; }
+*:focus-visible { outline: 2px solid #9cc3de; outline-offset: 1px; }
+button { font: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+.h-cond { font-family: 'Barlow Semi Condensed', Barlow, sans-serif; letter-spacing: 0.01em; }
+input[type=range] { accent-color: #7aa7c7; }
+input[type=date], input[type=text], input[type=number], select, textarea { @apply bg-ink border border-ink-line rounded px-2 py-1 text-sm text-fg; }
+input[type=date] { color-scheme: dark; }
+.vec-nonscale { vector-effect: non-scaling-stroke; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; } }
+@keyframes pulseBar { 0% { background-position: 0 0; } 100% { background-position: 24px 0; } }
+.progress-run { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.14) 0 6px, transparent 6px 12px); animation: pulseBar 0.9s linear infinite; }
