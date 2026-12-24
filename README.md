@@ -235,7 +235,7 @@ pip install -r requirements.txt   # includes pytest
 python3 -m pytest tests/ -v
 ```
 Covers: health/capabilities, project CRUD, upload validation (rejects bad extensions and corrupt files),
-the full async heuristic and demo-replay pipelines end to end, depth/DSM/slope/contour/building queries,
+the full async heuristic and demo-replay pipelines end - end, depth/DSM/slope/contour/building queries,
 the complete GCP lifecycle (add/toggle/delete) and calibration diagnostics, every measurement type including
 `profile`, chatbot/captioning answers checked against the *actual* backend data (not just "did it respond"),
 news demo-labelling, the accuracy dashboard's available/unavailable states, shadow simulation, time series,
