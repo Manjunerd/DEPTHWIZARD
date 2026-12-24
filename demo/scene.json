@@ -1,0 +1,102 @@
+{
+ "id": "demo",
+ "name": "Nandipur Test Region",
+ "kind": "demo",
+ "is_synthetic": true,
+ "district": "Nandipur District (fictional)",
+ "region": "Fictional test region",
+ "description": "Synthetic 2 km x 2 km scene: river valley, urban settlement, forested hill with a quarry, road network and 28 buildings.",
+ "crs": "EPSG:4326 (WGS84, local tangent approximation)",
+ "origin": {
+  "lat0": 17.97,
+  "lon0": 79.58
+ },
+ "size_m": 2048.0,
+ "img_px": 1024,
+ "grid_n": 512,
+ "cell_m": 4.0,
+ "mpp": 2.0,
+ "bounds": {
+  "west": 79.58,
+  "south": 17.97,
+  "east": 79.59934190430651,
+  "north": 17.988397412863815
+ },
+ "center": {
+  "lat": 17.979198706431905,
+  "lon": 79.58967095215326
+ },
+ "acquisition": {
+  "date": "2026-02-14",
+  "sensor": "Synthetic optical sensor (demo)",
+  "gsd_m": 2.0,
+  "sun_azimuth": 135.0,
+  "sun_elevation": 52.0,
+  "off_nadir_deg": 0
+ },
+ "processing": {
+  "mode": "demo_replay",
+  "estimator": "Synthetic depth simulator",
+  "trained_model": false
+ },
+ "regions": [
+  {
+   "id": "valley",
+   "name": "Nandi Valley",
+   "bbox": [
+    0,
+    0,
+    2048,
+    620
+   ],
+   "description": "Low-lying floodplain around the Nandi River (demo values ~120-150 m)."
+  },
+  {
+   "id": "urban",
+   "name": "Nandipur Settlement",
+   "bbox": [
+    500,
+    690,
+    1230,
+    1360
+   ],
+   "description": "Urban settlement on a gently sloping plateau (demo ~150-190 m)."
+  },
+  {
+   "id": "hill",
+   "name": "Bhairava Konda Hill",
+   "bbox": [
+    1150,
+    1080,
+    2048,
+    2048
+   ],
+   "description": "Forested hill with a quarry on the south-west flank (demo ~190-350 m)."
+  }
+ ],
+ "disclaimer": "SYNTHETIC DEMO DATA - fictional location. Elevations, heights, imagery, news and metrics are demonstration values, not real measurements.",
+ "images": {
+  "rgb": "satellite_scene.png",
+  "rgb_2023": "satellite_scene_2023.png",
+  "rgb_2025": "satellite_scene_2025.png",
+  "rgb_2026": "satellite_scene_2026.png",
+  "view_south": "view_south_oblique.png",
+  "view_north": "view_north_oblique.png"
+ },
+ "additional_views": [
+  {
+   "id": "view_south",
+   "filename": "view_south_oblique.png",
+   "direction": "South"
+  },
+  {
+   "id": "view_north",
+   "filename": "view_north_oblique.png",
+   "direction": "North"
+  }
+ ],
+ "warnings": [
+  "Synthetic scene: all values are demonstration data.",
+  "Vertical exaggeration in 3D is for visualisation only."
+ ]
+}

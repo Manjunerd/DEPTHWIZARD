@@ -1,0 +1,762 @@
+{
+ "synthetic": true,
+ "note": "SYNTHETIC DEMO DATA - fictional location. Elevations, heights, imagery, news and metrics are demonstration values, not real measurements.",
+ "buildings": [
+  {
+   "id": "B-001",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2017,
+   "footprint": [
+    [
+     882.73,
+     1196.37
+    ],
+    [
+     914.67,
+     1203.97
+    ],
+    [
+     908.88,
+     1228.3
+    ],
+    [
+     876.94,
+     1220.69
+    ]
+   ],
+   "rel_ground": 0.25406014919281006,
+   "rel_roof": 0.3105277121067047,
+   "confidence": 0.714
+  },
+  {
+   "id": "B-002",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2015,
+   "footprint": [
+    [
+     927.65,
+     1189.03
+    ],
+    [
+     959.7,
+     1196.27
+    ],
+    [
+     955.97,
+     1212.78
+    ],
+    [
+     923.92,
+     1205.54
+    ]
+   ],
+   "rel_ground": 0.2598525583744049,
+   "rel_roof": 0.3017827570438385,
+   "confidence": 0.741
+  },
+  {
+   "id": "B-003",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2026,
+   "footprint": [
+    [
+     1055.85,
+     1197.08
+    ],
+    [
+     1077.33,
+     1203.02
+    ],
+    [
+     1073.39,
+     1217.26
+    ],
+    [
+     1051.92,
+     1211.32
+    ]
+   ],
+   "rel_ground": 0.29378122091293335,
+   "rel_roof": 0.33209508657455444,
+   "confidence": 0.764
+  },
+  {
+   "id": "B-004",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2024,
+   "footprint": [
+    [
+     564.63,
+     1154.83
+    ],
+    [
+     575.08,
+     1156.84
+    ],
+    [
+     572.67,
+     1169.38
+    ],
+    [
+     562.22,
+     1167.37
+    ]
+   ],
+   "rel_ground": 0.24095557630062103,
+   "rel_roof": 0.25521647930145264,
+   "confidence": 0.864
+  },
+  {
+   "id": "B-005",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2021,
+   "footprint": [
+    [
+     647.61,
+     1133.56
+    ],
+    [
+     657.91,
+     1135.72
+    ],
+    [
+     653.84,
+     1155.15
+    ],
+    [
+     643.53,
+     1152.99
+    ]
+   ],
+   "rel_ground": 0.2377830296754837,
+   "rel_roof": 0.2657400965690613,
+   "confidence": 0.814
+  },
+  {
+   "id": "B-006",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2017,
+   "footprint": [
+    [
+     699.8,
+     1149.56
+    ],
+    [
+     725.26,
+     1155.52
+    ],
+    [
+     721.43,
+     1171.86
+    ],
+    [
+     695.97,
+     1165.9
+    ]
+   ],
+   "rel_ground": 0.2382102757692337,
+   "rel_roof": 0.2982097268104553,
+   "confidence": 0.675
+  },
+  {
+   "id": "B-007",
+   "name": "Public institution",
+   "type": "institutional",
+   "built_year": 2012,
+   "footprint": [
+    [
+     730.63,
+     1162.27
+    ],
+    [
+     782.98,
+     1172.64
+    ],
+    [
+     776.19,
+     1206.87
+    ],
+    [
+     723.85,
+     1196.49
+    ]
+   ],
+   "rel_ground": 0.23997971415519714,
+   "rel_roof": 0.27693432569503784,
+   "confidence": 0.813
+  },
+  {
+   "id": "B-008",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2021,
+   "footprint": [
+    [
+     1044.25,
+     1138.61
+    ],
+    [
+     1060.58,
+     1142.82
+    ],
+    [
+     1056.07,
+     1160.31
+    ],
+    [
+     1039.74,
+     1156.09
+    ]
+   ],
+   "rel_ground": 0.271057665348053,
+   "rel_roof": 0.29472437500953674,
+   "confidence": 0.848
+  },
+  {
+   "id": "B-009",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2024,
+   "footprint": [
+    [
+     575.26,
+     1127.84
+    ],
+    [
+     593.17,
+     1131.37
+    ],
+    [
+     589.49,
+     1150.08
+    ],
+    [
+     571.58,
+     1146.55
+    ]
+   ],
+   "rel_ground": 0.24058562517166138,
+   "rel_roof": 0.264228492975235,
+   "confidence": 0.844
+  },
+  {
+   "id": "B-010",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2017,
+   "footprint": [
+    [
+     889.76,
+     1083.94
+    ],
+    [
+     908.4,
+     1088.12
+    ],
+    [
+     903.58,
+     1109.61
+    ],
+    [
+     884.95,
+     1105.44
+    ]
+   ],
+   "rel_ground": 0.2339942455291748,
+   "rel_roof": 0.26233339309692383,
+   "confidence": 0.798
+  },
+  {
+   "id": "B-011",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2025,
+   "footprint": [
+    [
+     1114.8,
+     1108.42
+    ],
+    [
+     1133.71,
+     1112.58
+    ],
+    [
+     1130.89,
+     1125.43
+    ],
+    [
+     1111.97,
+     1121.27
+    ]
+   ],
+   "rel_ground": 0.30231377482414246,
+   "rel_roof": 0.3276897668838501,
+   "confidence": 0.818
+  },
+  {
+   "id": "B-012",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2020,
+   "footprint": [
+    [
+     624.95,
+     1038.11
+    ],
+    [
+     642.64,
+     1041.77
+    ],
+    [
+     640.17,
+     1053.71
+    ],
+    [
+     622.48,
+     1050.05
+    ]
+   ],
+   "rel_ground": 0.22872640192508698,
+   "rel_roof": 0.2526077628135681,
+   "confidence": 0.835
+  },
+  {
+   "id": "B-013",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2017,
+   "footprint": [
+    [
+     671.04,
+     1018.7
+    ],
+    [
+     690.38,
+     1022.29
+    ],
+    [
+     687.69,
+     1036.76
+    ],
+    [
+     668.35,
+     1033.17
+    ]
+   ],
+   "rel_ground": 0.22313468158245087,
+   "rel_roof": 0.26700055599212646,
+   "confidence": 0.726
+  },
+  {
+   "id": "B-014",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2016,
+   "footprint": [
+    [
+     717.6,
+     1060.13
+    ],
+    [
+     743.06,
+     1064.56
+    ],
+    [
+     739.43,
+     1085.4
+    ],
+    [
+     713.97,
+     1080.97
+    ]
+   ],
+   "rel_ground": 0.22681555151939392,
+   "rel_roof": 0.2870149314403534,
+   "confidence": 0.725
+  },
+  {
+   "id": "B-015",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2019,
+   "footprint": [
+    [
+     758.27,
+     1048.01
+    ],
+    [
+     776.48,
+     1051.04
+    ],
+    [
+     772.1,
+     1077.27
+    ],
+    [
+     753.89,
+     1074.23
+    ]
+   ],
+   "rel_ground": 0.22551430761814117,
+   "rel_roof": 0.27989330887794495,
+   "confidence": 0.705
+  },
+  {
+   "id": "B-016",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2022,
+   "footprint": [
+    [
+     804.27,
+     1042.87
+    ],
+    [
+     821.36,
+     1045.78
+    ],
+    [
+     817.46,
+     1068.63
+    ],
+    [
+     800.37,
+     1065.72
+    ]
+   ],
+   "rel_ground": 0.22392067313194275,
+   "rel_roof": 0.29508811235427856,
+   "confidence": 0.668
+  },
+  {
+   "id": "B-017",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2026,
+   "footprint": [
+    [
+     582.22,
+     996.95
+    ],
+    [
+     603.92,
+     1001.48
+    ],
+    [
+     600.48,
+     1017.99
+    ],
+    [
+     578.77,
+     1013.45
+    ]
+   ],
+   "rel_ground": 0.22643449902534485,
+   "rel_roof": 0.251278817653656,
+   "confidence": 0.814
+  },
+  {
+   "id": "B-018",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2016,
+   "footprint": [
+    [
+     808.79,
+     971.95
+    ],
+    [
+     841.18,
+     977.65
+    ],
+    [
+     836.2,
+     1005.92
+    ],
+    [
+     803.81,
+     1000.21
+    ]
+   ],
+   "rel_ground": 0.21736417710781097,
+   "rel_roof": 0.2896725535392761,
+   "confidence": 0.716
+  },
+  {
+   "id": "B-019",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2018,
+   "footprint": [
+    [
+     915.68,
+     980.25
+    ],
+    [
+     939.48,
+     985.23
+    ],
+    [
+     935.47,
+     1004.4
+    ],
+    [
+     911.67,
+     999.42
+    ]
+   ],
+   "rel_ground": 0.22543708980083466,
+   "rel_roof": 0.28821736574172974,
+   "confidence": 0.693
+  },
+  {
+   "id": "B-020",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2018,
+   "footprint": [
+    [
+     959.49,
+     987.11
+    ],
+    [
+     985.08,
+     992.49
+    ],
+    [
+     981.32,
+     1010.36
+    ],
+    [
+     955.73,
+     1004.98
+    ]
+   ],
+   "rel_ground": 0.2322472333908081,
+   "rel_roof": 0.2927071750164032,
+   "confidence": 0.68
+  },
+  {
+   "id": "B-021",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2018,
+   "footprint": [
+    [
+     973.9,
+     953.13
+    ],
+    [
+     997.03,
+     958.64
+    ],
+    [
+     991.71,
+     980.96
+    ],
+    [
+     968.58,
+     975.45
+    ]
+   ],
+   "rel_ground": 0.23000723123550415,
+   "rel_roof": 0.34088829159736633,
+   "confidence": 0.668
+  },
+  {
+   "id": "B-022",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2026,
+   "footprint": [
+    [
+     1126.12,
+     996.66
+    ],
+    [
+     1135.89,
+     998.87
+    ],
+    [
+     1132.72,
+     1012.91
+    ],
+    [
+     1122.95,
+     1010.71
+    ]
+   ],
+   "rel_ground": 0.2713325619697571,
+   "rel_roof": 0.3025386333465576,
+   "confidence": 0.797
+  },
+  {
+   "id": "B-023",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2015,
+   "footprint": [
+    [
+     682.49,
+     905.08
+    ],
+    [
+     698.37,
+     908.86
+    ],
+    [
+     695.48,
+     921.04
+    ],
+    [
+     679.59,
+     917.26
+    ]
+   ],
+   "rel_ground": 0.20440727472305298,
+   "rel_roof": 0.23416055738925934,
+   "confidence": 0.799
+  },
+  {
+   "id": "B-024",
+   "name": "Commercial building",
+   "type": "commercial",
+   "built_year": 2019,
+   "footprint": [
+    [
+     799.32,
+     915.69
+    ],
+    [
+     825.4,
+     920.5
+    ],
+    [
+     820.36,
+     947.83
+    ],
+    [
+     794.28,
+     943.02
+    ]
+   ],
+   "rel_ground": 0.21087953448295593,
+   "rel_roof": 0.2779434621334076,
+   "confidence": 0.718
+  },
+  {
+   "id": "B-025",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2017,
+   "footprint": [
+    [
+     1087.94,
+     932.39
+    ],
+    [
+     1108.4,
+     936.37
+    ],
+    [
+     1106.06,
+     948.4
+    ],
+    [
+     1085.6,
+     944.42
+    ]
+   ],
+   "rel_ground": 0.2443050742149353,
+   "rel_roof": 0.2735854983329773,
+   "confidence": 0.812
+  },
+  {
+   "id": "B-026",
+   "name": "Public institution",
+   "type": "institutional",
+   "built_year": 2025,
+   "footprint": [
+    [
+     1106.92,
+     875.78
+    ],
+    [
+     1167.1,
+     890.11
+    ],
+    [
+     1158.31,
+     927.0
+    ],
+    [
+     1098.14,
+     912.66
+    ]
+   ],
+   "rel_ground": 0.23665167391300201,
+   "rel_roof": 0.28905388712882996,
+   "confidence": 0.805
+  },
+  {
+   "id": "B-027",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2025,
+   "footprint": [
+    [
+     1136.73,
+     936.42
+    ],
+    [
+     1149.8,
+     939.2
+    ],
+    [
+     1146.23,
+     955.98
+    ],
+    [
+     1133.16,
+     953.2
+    ]
+   ],
+   "rel_ground": 0.25343719124794006,
+   "rel_roof": 0.28714558482170105,
+   "confidence": 0.79
+  },
+  {
+   "id": "B-028",
+   "name": "Residential block",
+   "type": "residential",
+   "built_year": 2019,
+   "footprint": [
+    [
+     697.25,
+     838.43
+    ],
+    [
+     714.48,
+     841.83
+    ],
+    [
+     712.11,
+     853.83
+    ],
+    [
+     694.89,
+     850.43
+    ]
+   ],
+   "rel_ground": 0.19151681661605835,
+   "rel_roof": 0.2223314791917801,
+   "confidence": 0.787
+  }
+ ]
+}

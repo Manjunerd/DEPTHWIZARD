@@ -1,0 +1,5 @@
+# Optional: real monocular depth estimation (DEPTH_BACKEND=model). Not needed for demo mode.
+# CPU-only torch is much smaller than the default PyPI build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1
+transformers>=4.45,<5.0

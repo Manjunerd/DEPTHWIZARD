@@ -1,0 +1,266 @@
+{
+ "feed": "Demo News Feed",
+ "note": "Sample articles for the fictional Nandipur region. Not real news.",
+ "categories": [
+  "Disaster",
+  "Weather",
+  "Infrastructure",
+  "Environment",
+  "Government",
+  "Local events"
+ ],
+ "articles": [
+  {
+   "id": "N-001",
+   "headline": "Flood-preparedness drill held along the Nandi River",
+   "source": "Nandipur Chronicle (demo)",
+   "date": "2026-09-18",
+   "location": "Nandi River banks",
+   "coordinates": {
+    "lat": 17.973953,
+    "lon": 79.5885
+   },
+   "xy": [
+    900,
+    440
+   ],
+   "category": "Disaster",
+   "summary": "District teams rehearsed evacuation routes for low-lying farmland near the river. Officials asked residents to keep the Bridge Road corridor clear during the monsoon tail.",
+   "demo": true
+  },
+  {
+   "id": "N-002",
+   "headline": "Landslide watch issued for Bhairava Konda Hill Road",
+   "source": "District Info Bureau (demo)",
+   "date": "2026-09-16",
+   "location": "Hill Road",
+   "coordinates": {
+    "lat": 17.981768,
+    "lon": 79.594166
+   },
+   "xy": [
+    1500,
+    1310
+   ],
+   "category": "Disaster",
+   "summary": "Heavy overnight rain prompted a precautionary watch on the switchback section of Hill Road. Geologists will review slope stability near the quarry access.",
+   "demo": true
+  },
+  {
+   "id": "N-003",
+   "headline": "Weather bulletin: scattered showers, gusty winds this week",
+   "source": "District Weather Desk (demo)",
+   "date": "2026-09-20",
+   "location": "Nandipur",
+   "coordinates": {
+    "lat": 17.978983,
+    "lon": 79.5885
+   },
+   "xy": [
+    900,
+    1000
+   ],
+   "category": "Weather",
+   "summary": "Scattered thunderstorms are expected through Thursday with gusty winds in the afternoons. River levels are being monitored.",
+   "demo": true
+  },
+  {
+   "id": "N-004",
+   "headline": "Bridge Road resurfacing to begin next month",
+   "source": "Nandipur Chronicle (demo)",
+   "date": "2026-09-12",
+   "location": "Bridge Road",
+   "coordinates": {
+    "lat": 17.973773,
+    "lon": 79.586611
+   },
+   "xy": [
+    700,
+    420
+   ],
+   "category": "Infrastructure",
+   "summary": "Works will be carried out in night shifts to limit disruption. A temporary diversion will use the highway.",
+   "demo": true
+  },
+  {
+   "id": "N-005",
+   "headline": "Ring Road South extension opens to traffic",
+   "source": "Public Works Update (demo)",
+   "date": "2026-08-29",
+   "location": "Ring Road South",
+   "coordinates": {
+    "lat": 17.978085,
+    "lon": 79.591522
+   },
+   "xy": [
+    1220,
+    900
+   ],
+   "category": "Infrastructure",
+   "summary": "The new link between the highway and Hill Road is open, cutting travel time to the hill villages.",
+   "demo": true
+  },
+  {
+   "id": "N-006",
+   "headline": "Survey team maps quarry expansion on the hill flank",
+   "source": "Environment Watch (demo)",
+   "date": "2026-09-05",
+   "location": "Quarry, Bhairava Konda",
+   "coordinates": {
+    "lat": 17.982756,
+    "lon": 79.592561
+   },
+   "xy": [
+    1330,
+    1420
+   ],
+   "category": "Environment",
+   "summary": "A remote-sensing survey documented the growth of the quarry pit over three years and recommended benching and re-vegetation plans.",
+   "demo": true
+  },
+  {
+   "id": "N-007",
+   "headline": "Forest department flags tree clearing on lower slopes",
+   "source": "Environment Watch (demo)",
+   "date": "2026-08-22",
+   "location": "Hill lower slope",
+   "coordinates": {
+    "lat": 17.981498,
+    "lon": 79.590955
+   },
+   "xy": [
+    1160,
+    1280
+   ],
+   "category": "Environment",
+   "summary": "Satellite comparison shows loss of canopy cover near the hill road. An inspection has been scheduled.",
+   "demo": true
+  },
+  {
+   "id": "N-008",
+   "headline": "River clean-up drive draws 300 volunteers",
+   "source": "Nandipur Chronicle (demo)",
+   "date": "2026-09-08",
+   "location": "Nandi River",
+   "coordinates": {
+    "lat": 17.974492,
+    "lon": 79.594166
+   },
+   "xy": [
+    1500,
+    500
+   ],
+   "category": "Environment",
+   "summary": "Volunteers removed several tonnes of waste from the river banks east of the highway.",
+   "demo": true
+  },
+  {
+   "id": "N-009",
+   "headline": "New health centre wing approved for Nandipur",
+   "source": "District Info Bureau (demo)",
+   "date": "2026-09-01",
+   "location": "Nandipur Settlement",
+   "coordinates": {
+    "lat": 17.979971,
+    "lon": 79.589539
+   },
+   "xy": [
+    1010,
+    1110
+   ],
+   "category": "Government",
+   "summary": "The additional wing will add outpatient capacity for the growing settlement.",
+   "demo": true
+  },
+  {
+   "id": "N-010",
+   "headline": "Land-use survey to update building records",
+   "source": "Revenue Office Notice (demo)",
+   "date": "2026-08-25",
+   "location": "Nandipur Settlement",
+   "coordinates": {
+    "lat": 17.979199,
+    "lon": 79.588122
+   },
+   "xy": [
+    860,
+    1024
+   ],
+   "category": "Government",
+   "summary": "Height-aware building records derived from satellite data will support planning and disaster-response mapping.",
+   "demo": true
+  },
+  {
+   "id": "N-011",
+   "headline": "Weekend farmers' market moves to the school grounds",
+   "source": "Nandipur Chronicle (demo)",
+   "date": "2026-09-19",
+   "location": "Nandipur Settlement",
+   "coordinates": {
+    "lat": 17.9806,
+    "lon": 79.587178
+   },
+   "xy": [
+    760,
+    1180
+   ],
+   "category": "Local events",
+   "summary": "Vendors will use the school grounds while the market square is repaved.",
+   "demo": true
+  },
+  {
+   "id": "N-012",
+   "headline": "Heritage walk explores the old ridge temple trail",
+   "source": "Local Events Board (demo)",
+   "date": "2026-09-27",
+   "location": "Bhairava Konda",
+   "coordinates": {
+    "lat": 17.985181,
+    "lon": 79.594922
+   },
+   "xy": [
+    1580,
+    1690
+   ],
+   "category": "Local events",
+   "summary": "A guided sunrise walk from the trailhead on Hill Road. Registration is free.",
+   "demo": true
+  },
+  {
+   "id": "N-013",
+   "headline": "Water levels stable at Nandi River gauge",
+   "source": "District Weather Desk (demo)",
+   "date": "2026-09-21",
+   "location": "Nandi River gauge",
+   "coordinates": {
+    "lat": 17.974222,
+    "lon": 79.591333
+   },
+   "xy": [
+    1200,
+    470
+   ],
+   "category": "Weather",
+   "summary": "Gauge readings remain below the warning mark; the next update is due this evening.",
+   "demo": true
+  },
+  {
+   "id": "N-014",
+   "headline": "Highway lane markings refreshed between Nandipur and the industrial cluster",
+   "source": "Public Works Update (demo)",
+   "date": "2026-09-10",
+   "location": "NH Nandipur Highway",
+   "coordinates": {
+    "lat": 17.976827,
+    "lon": 79.592278
+   },
+   "xy": [
+    1300,
+    760
+   ],
+   "category": "Infrastructure",
+   "summary": "Crews completed repainting ahead of the festival season traffic.",
+   "demo": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+# ---- environments / secrets ----
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# ---- Node / frontend ----
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# ---- generated / runtime data (never commit uploads, generated rasters, or project state) ----
+backend/app/data/uploads/
+backend/app/data/generated/
+backend/app/data/projects/
+backend/app/data/state/
+backend/app/data/projects.json
+demo/gamus_sample/
+
+# Keep the shipped demo dataset itself (it is committed intentionally so the app is demonstrable out of the box),
+# but never the per-run _internal/exports scratch directory it accumulates at runtime.
+demo/_internal/exports/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

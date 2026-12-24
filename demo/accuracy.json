@@ -1,0 +1,446 @@
+{
+ "available": true,
+ "label": "Demo / Synthetic Evaluation",
+ "synthetic": true,
+ "disclaimer": "Metrics compare a SIMULATED estimator against synthetic ground truth. They do not represent real model performance.",
+ "summary": {
+  "mae_m": 1.430696964263916,
+  "rmse_m": 1.815185785293579,
+  "dem_mae_m": 1.3674466609954834,
+  "dem_rmse_m": 1.6999893188476562,
+  "building_height_mae_m": 0.8069767691250865,
+  "building_height_rmse_m": 0.881834956047756,
+  "building_height_bias_m": -0.8069767691250865,
+  "footprint_iou": 0.8734563412472227,
+  "confidence_mean": 0.862722635269165,
+  "gcp_rmse_m": 1.1357783987813652,
+  "gcp_count": 6,
+  "registration_error_m": 1.02634689871475
+ },
+ "calibration": {
+  "status": "calibrated",
+  "scale": 298.38673624591377,
+  "offset": 98.7137278337168,
+  "mae_before_m": 14.361007690429688,
+  "mae_after_m": 1.430696964263916,
+  "rmse_before_m": 15.94637680053711,
+  "rmse_after_m": 1.815185785293579
+ },
+ "regions": [
+  {
+   "region": "Nandi Valley",
+   "mae": 0.9418169856071472,
+   "rmse": 1.229636788368225,
+   "bias": 0.4948444962501526
+  },
+  {
+   "region": "Nandipur Settlement",
+   "mae": 1.2193797826766968,
+   "rmse": 1.6775970458984375,
+   "bias": -0.07746747136116028
+  },
+  {
+   "region": "Bhairava Konda Hill",
+   "mae": 2.2226481437683105,
+   "rmse": 2.4876339435577393,
+   "bias": 2.1557750701904297
+  }
+ ],
+ "error_histogram": {
+  "edges": [
+   -8.0,
+   -7.5,
+   -7.0,
+   -6.5,
+   -6.0,
+   -5.5,
+   -5.0,
+   -4.5,
+   -4.0,
+   -3.5,
+   -3.0,
+   -2.5,
+   -2.0,
+   -1.5,
+   -1.0,
+   -0.5,
+   0.0,
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   2.5,
+   3.0,
+   3.5,
+   4.0,
+   4.5,
+   5.0,
+   5.5,
+   6.0,
+   6.5,
+   7.0,
+   7.5,
+   8.0
+  ],
+  "counts": [
+   114,
+   23,
+   41,
+   58,
+   76,
+   111,
+   156,
+   197,
+   260,
+   1384,
+   5734,
+   6687,
+   8521,
+   12384,
+   20119,
+   27299,
+   28759,
+   33443,
+   41078,
+   27357,
+   12859,
+   10310,
+   11067,
+   8420,
+   3703,
+   566,
+   374,
+   317,
+   239,
+   197,
+   117,
+   174
+  ]
+ },
+ "buildings": [
+  {
+   "id": "B-001",
+   "estimated": 16.85,
+   "reference": 17.6,
+   "error": -0.75,
+   "iou": 0.9325808419768151,
+   "centroid_offset_m": 0.23708706473985422,
+   "confidence": 0.714
+  },
+  {
+   "id": "B-002",
+   "estimated": 12.51,
+   "reference": 13.251569943471257,
+   "error": -0.7415699434712568,
+   "iou": 0.8988907849829352,
+   "centroid_offset_m": 0.9798276622900208,
+   "confidence": 0.741
+  },
+  {
+   "id": "B-003",
+   "estimated": 11.43,
+   "reference": 12.870411494669707,
+   "error": -1.440411494669707,
+   "iou": 0.7028985507246377,
+   "centroid_offset_m": 2.415953744191623,
+   "confidence": 0.764
+  },
+  {
+   "id": "B-004",
+   "estimated": 4.26,
+   "reference": 5.51166144931273,
+   "error": -1.2516614493127305,
+   "iou": 0.7879282218597063,
+   "centroid_offset_m": 1.0304925429875866,
+   "confidence": 0.864
+  },
+  {
+   "id": "B-005",
+   "estimated": 8.34,
+   "reference": 9.046035962878383,
+   "error": -0.7060359628783832,
+   "iou": 0.8843995510662177,
+   "centroid_offset_m": 0.4843948462967388,
+   "confidence": 0.814
+  },
+  {
+   "id": "B-006",
+   "estimated": 17.9,
+   "reference": 18.78651260772564,
+   "error": -0.886512607725642,
+   "iou": 0.8285420944558521,
+   "centroid_offset_m": 1.2941974715323556,
+   "confidence": 0.675
+  },
+  {
+   "id": "B-007",
+   "estimated": 11.03,
+   "reference": 11.2,
+   "error": -0.16999999999999993,
+   "iou": 0.8993686380621054,
+   "centroid_offset_m": 1.716821475212963,
+   "confidence": 0.813
+  },
+  {
+   "id": "B-008",
+   "estimated": 7.06,
+   "reference": 8.690208945140665,
+   "error": -1.630208945140665,
+   "iou": 0.8653992395437262,
+   "centroid_offset_m": 1.1157483474200853,
+   "confidence": 0.848
+  },
+  {
+   "id": "B-009",
+   "estimated": 7.05,
+   "reference": 7.32444513708521,
+   "error": -0.2744451370852099,
+   "iou": 0.9574616457461645,
+   "centroid_offset_m": 0.44212891878443594,
+   "confidence": 0.844
+  },
+  {
+   "id": "B-010",
+   "estimated": 8.46,
+   "reference": 8.962918451545338,
+   "error": -0.5029184515453373,
+   "iou": 0.924877517691889,
+   "centroid_offset_m": 0.8063738192556689,
+   "confidence": 0.798
+  },
+  {
+   "id": "B-011",
+   "estimated": 7.57,
+   "reference": 8.28630588761507,
+   "error": -0.7163058876150696,
+   "iou": 0.8903107861060329,
+   "centroid_offset_m": 0.902204678739838,
+   "confidence": 0.818
+  },
+  {
+   "id": "B-012",
+   "estimated": 7.13,
+   "reference": 7.89601069188147,
+   "error": -0.76601069188147,
+   "iou": 0.866923818707811,
+   "centroid_offset_m": 0.5681960219981701,
+   "confidence": 0.835
+  },
+  {
+   "id": "B-013",
+   "estimated": 13.09,
+   "reference": 13.854072068112822,
+   "error": -0.7640720681128226,
+   "iou": 0.703862660944206,
+   "centroid_offset_m": 2.4425954630015383,
+   "confidence": 0.726
+  },
+  {
+   "id": "B-014",
+   "estimated": 17.96,
+   "reference": 18.7,
+   "error": -0.7399999999999984,
+   "iou": 0.8849557522123894,
+   "centroid_offset_m": 0.8809732534420818,
+   "confidence": 0.725
+  },
+  {
+   "id": "B-015",
+   "estimated": 16.23,
+   "reference": 16.977806667108158,
+   "error": -0.7478066671081578,
+   "iou": 0.8503529411764705,
+   "centroid_offset_m": 1.3943965676297376,
+   "confidence": 0.705
+  },
+  {
+   "id": "B-016",
+   "estimated": 21.24,
+   "reference": 22.40358553518154,
+   "error": -1.163585535181543,
+   "iou": 0.8114710568242167,
+   "centroid_offset_m": 1.7161693779533809,
+   "confidence": 0.668
+  },
+  {
+   "id": "B-017",
+   "estimated": 7.41,
+   "reference": 7.792168438673225,
+   "error": -0.3821684386732249,
+   "iou": 0.9097472924187726,
+   "centroid_offset_m": 0.6102383547190565,
+   "confidence": 0.814
+  },
+  {
+   "id": "B-018",
+   "estimated": 21.58,
+   "reference": 22.617645180776822,
+   "error": -1.037645180776824,
+   "iou": 0.8371351483934265,
+   "centroid_offset_m": 1.9754664699160212,
+   "confidence": 0.716
+  },
+  {
+   "id": "B-019",
+   "estimated": 18.73,
+   "reference": 19.282658598810542,
+   "error": -0.5526585988105417,
+   "iou": 0.9246376811594202,
+   "centroid_offset_m": 0.4748349361355828,
+   "confidence": 0.693
+  },
+  {
+   "id": "B-020",
+   "estimated": 18.04,
+   "reference": 18.90653890658097,
+   "error": -0.8665389065809705,
+   "iou": 0.8893783651492903,
+   "centroid_offset_m": 1.0106536946444575,
+   "confidence": 0.68
+  },
+  {
+   "id": "B-021",
+   "estimated": 33.09,
+   "reference": 34.2,
+   "error": -1.1099999999999994,
+   "iou": 0.8667486674866749,
+   "centroid_offset_m": 1.2409396991892367,
+   "confidence": 0.668
+  },
+  {
+   "id": "B-022",
+   "estimated": 9.31,
+   "reference": 10.465303536885802,
+   "error": -1.1553035368858016,
+   "iou": 0.7985611510791367,
+   "centroid_offset_m": 1.2092003386562946,
+   "confidence": 0.797
+  },
+  {
+   "id": "B-023",
+   "estimated": 8.88,
+   "reference": 9.893657856065607,
+   "error": -1.0136578560656062,
+   "iou": 0.9205658324265505,
+   "centroid_offset_m": 0.3805602318641122,
+   "confidence": 0.799
+  },
+  {
+   "id": "B-024",
+   "estimated": 20.01,
+   "reference": 20.30878477143873,
+   "error": -0.2987847714387293,
+   "iou": 0.9343579891130324,
+   "centroid_offset_m": 0.8801962480347794,
+   "confidence": 0.718
+  },
+  {
+   "id": "B-025",
+   "estimated": 8.74,
+   "reference": 9.768526435250442,
+   "error": -1.0285264352504413,
+   "iou": 0.9650283553875236,
+   "centroid_offset_m": 0.3790143421770897,
+   "confidence": 0.812
+  },
+  {
+   "id": "B-026",
+   "estimated": 15.64,
+   "reference": 15.8,
+   "error": -0.16000000000000014,
+   "iou": 0.9806079664570231,
+   "centroid_offset_m": 0.1358410270734695,
+   "confidence": 0.805
+  },
+  {
+   "id": "B-027",
+   "estimated": 10.06,
+   "reference": 10.831950816912723,
+   "error": -0.7719508169127227,
+   "iou": 0.8489140698772427,
+   "centroid_offset_m": 1.1083652658808234,
+   "confidence": 0.79
+  },
+  {
+   "id": "B-028",
+   "estimated": 9.19,
+   "reference": 10.156570152379565,
+   "error": -0.9665701523795658,
+   "iou": 0.8908709338929696,
+   "centroid_offset_m": 0.904841300245993,
+   "confidence": 0.787
+  }
+ ],
+ "reliability": [
+  {
+   "confidence": 0.55,
+   "mae": 1.8670599460601807,
+   "share_pct": 2.2830963134765625
+  },
+  {
+   "confidence": 0.6499999999999999,
+   "mae": 2.0210728645324707,
+   "share_pct": 3.9943695068359375
+  },
+  {
+   "confidence": 0.75,
+   "mae": 1.9023268222808838,
+   "share_pct": 13.602828979492188
+  },
+  {
+   "confidence": 0.8499999999999999,
+   "mae": 1.8010143041610718,
+   "share_pct": 32.427978515625
+  },
+  {
+   "confidence": 0.95,
+   "mae": 0.9737259149551392,
+   "share_pct": 47.68333435058594
+  }
+ ],
+ "gcp_residuals": [
+  {
+   "id": "GCP-01",
+   "label": "GCP-01",
+   "observed": 129.39,
+   "predicted": 131.1730696809475,
+   "residual": -1.7830696809475057
+  },
+  {
+   "id": "GCP-02",
+   "label": "GCP-02",
+   "observed": 356.09,
+   "predicted": 356.39105617729047,
+   "residual": -0.3010561772904907
+  },
+  {
+   "id": "GCP-03",
+   "label": "GCP-03",
+   "observed": 133.57,
+   "predicted": 131.59317028048562,
+   "residual": 1.9768297195143703
+  },
+  {
+   "id": "GCP-04",
+   "label": "GCP-04",
+   "observed": 257.29,
+   "predicted": 256.68530124703216,
+   "residual": 0.6046987529678631
+  },
+  {
+   "id": "GCP-05",
+   "label": "GCP-05",
+   "observed": 147.17,
+   "predicted": 147.60943949903253,
+   "residual": -0.4394394990325452
+  },
+  {
+   "id": "GCP-06",
+   "label": "GCP-06",
+   "observed": 160.47,
+   "predicted": 160.52796311521166,
+   "residual": -0.05796311521166331
+  }
+ ],
+ "version": 1
+}

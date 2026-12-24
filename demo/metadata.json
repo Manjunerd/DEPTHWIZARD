@@ -1,0 +1,39 @@
+{
+ "synthetic": true,
+ "name": "Nandipur Test Region",
+ "crs": "EPSG:4326 (WGS84, local tangent approximation)",
+ "bounds": {
+  "west": 79.58,
+  "south": 17.97,
+  "east": 79.59934190430651,
+  "north": 17.988397412863815
+ },
+ "size_m": 2048.0,
+ "gsd_m": 2.0,
+ "acquisition": {
+  "date": "2026-02-14",
+  "sensor": "Synthetic optical sensor (demo)",
+  "gsd_m": 2.0,
+  "sun_azimuth": 135.0,
+  "sun_elevation": 52.0,
+  "off_nadir_deg": 0
+ },
+ "processing": {
+  "mode": "demo_replay",
+  "estimator": "Synthetic depth simulator",
+  "trained_model": false
+ },
+ "elevation_demo_values": {
+  "valley_m": "120-150",
+  "urban_m": "150-190",
+  "hill_m": "190-350"
+ },
+ "calibration": {
+  "status": "calibrated",
+  "a": 298.38673624591377,
+  "b": 98.7137278337168,
+  "rmse": 1.1357783987813652,
+  "n_gcp": 6
+ },
+ "disclaimer": "SYNTHETIC DEMO DATA - fictional location. Elevations, heights, imagery, news and metrics are demonstration values, not real measurements."
+}
